@@ -1,2 +1,5 @@
-# codeaibc-laibagulzar-new-project
-New project by laiba gulzar
+# New project
+
+Built by **laiba gulzar** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/laibagulzar/new-project/

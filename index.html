@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Fake Order Filter Kit — Free Sample + Rs 10,000 Web Apps &amp; SaaS</title>
+<meta name="description" content="A free sample kit that helps Pakistani COD sellers filter fake and refused orders before dispatch. Plus a one-time Rs 10,000 offer to get your own web app or SaaS tool built and published." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+/* Hallmark stamp: single-file dark landing, one accent, editorial serif heads */
+/* Critique: no stats, no testimonials, no invented contacts; every control works */
+:root {
+  --bg: #0d1117;
+  --surface: #141a22;
+  --surface-2: #1a212b;
+  --border: #26303d;
+  --text: #e8edf4;
+  --muted: #9aa7b5;
+  --accent: #f5b942;
+  --accent-ink: #1a1205;
+  --radius: 14px;
+  --radius-sm: 10px;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 40px;
+  --space-5: 64px;
+  --space-6: 96px;
+  --measure: 62ch;
+  --container: 1080px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+html, body { overflow-x: clip; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.container {
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--space-3);
+}
+h1, h2, h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: 1.15;
+  overflow-wrap: break-word;
+  min-width: 0;
+}
+h1 { font-size: clamp(2.1rem, 5.2vw, 3.4rem); }
+h2 { font-size: clamp(1.6rem, 3.6vw, 2.3rem); }
+h3 { font-size: 1.15rem; }
+p { max-width: var(--measure); color: var(--muted); }
+a { color: var(--accent); }
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+section { padding-block: var(--space-6); }
+.section-head { margin-bottom: var(--space-4); }
+.section-head p { margin-top: var(--space-2); }
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 12px 22px;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  font: 600 1rem var(--font-body);
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 200ms ease-out, border-color 200ms ease-out, transform 150ms ease-out;
+}
+.btn:active { transform: translateY(1px); }
+.btn-primary { background: var(--accent); color: var(--accent-ink); }
+.btn-primary:hover { background: #ffd06a; }
+.btn-ghost { background: transparent; color: var(--text); border-color: var(--border); }
+.btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+
+/* Nav */
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+}
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  min-height: 64px;
+}
+.brand {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: var(--text);
+  text-decoration: none;
+}
+.brand span { color: var(--accent); }
+.nav-links { display: flex; gap: var(--space-3); list-style: none; }
+.nav-links a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+.nav-links a:hover { color: var(--text); }
+.menu-toggle {
+  display: none;
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  min-width: 44px;
+  min-height: 44px;
+  cursor: pointer;
+}
+@media (max-width: 720px) {
+  .menu-toggle { display: inline-flex; align-items: center; justify-content: center; }
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 64px;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: var(--space-3);
+    gap: var(--space-2);
+  }
+  .nav-links.open { display: flex; }
+  .nav-links a { display: block; padding: 10px 4px; font-size: 1rem; }
+}
+
+/* Hero */
+.hero { padding-block: var(--space-6) var(--space-5); }
+.hero-inner { display: grid; gap: var(--space-4); }
+.hero h1 { max-width: 20ch; }
+.hero .lede { font-size: 1.15rem; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.hero-note { font-size: 0.9rem; }
+@media (min-width: 900px) {
+  .hero-inner { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); align-items: center; }
+}
+.hero-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-3);
+  box-shadow: var(--shadow);
+}
+.hero-card h3 { margin-bottom: var(--space-2); }
+.hero-card ul { list-style: none; display: grid; gap: 10px; }
+.hero-card li {
+  display: flex;
+  gap: 10px;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.hero-card li svg { flex: none; margin-top: 4px; }
+
+/* Problem */
+.problem-grid {
+  display: grid;
+  gap: var(--space-2);
+  grid-template-columns: repeat(auto-fit, minmax(0, 240px));
+}
+.problem-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-3);
+}
+.problem-card h3 { margin-bottom: 6px; }
+.problem-card p { font-size: 0.95rem; }
+
+/* Kit */
+.kit-list { display: grid; gap: var(--space-2); counter-reset: kit; }
+.kit-item {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: var(--space-2);
+  align-items: start;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-3);
+}
+.kit-num {
+  counter-increment: kit;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  font: 600 0.95rem var(--font-display);
+  color: var(--accent);
+}
+.kit-num::before { content: counter(kit, decimal-leading-zero); }
+.kit-item p { font-size: 0.95rem; margin-top: 4px; }
+
+/* Sample */
+.sample-panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-4) var(--space-3);
+  display: grid;
+  gap: var(--space-3);
+  justify-items: start;
+}
+@media (min-width: 800px) {
+  .sample-panel {
+    grid-template-columns: minmax(0, 1.5fr) auto;
+    align-items: center;
+    padding: var(--space-4);
+  }
+}
+
+/* Pricing */
+.price-panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-4) var(--space-3);
+  box-shadow: var(--shadow);
+}
+@media (min-width: 800px) { .price-panel { padding: var(--space-5) var(--space-4); } }
+.price-tag {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4.5vw, 2.8rem);
+  color: var(--accent);
+}
+.price-tag small {
+  display: block;
+  font: 500 0.95rem var(--font-body);
+  color: var(--muted);
+  margin-top: 4px;
+}
+.includes { list-style: none; display: grid; gap: 10px; margin-block: var(--space-3); }
+.includes li { display: flex; gap: 10px; color: var(--muted); }
+.includes svg { flex: none; margin-top: 4px; }
+.price-actions { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+
+/* FAQ */
+.faq { display: grid; gap: var(--space-2); }
+.faq-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+.faq-item summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 16px 18px;
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--text);
+  list-style: none;
+  min-height: 48px;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after {
+  content: "+";
+  font-size: 1.3rem;
+  color: var(--accent);
+  transition: transform 200ms ease-out;
+}
+.faq-item[open] summary::after { transform: rotate(45deg); }
+.faq-item .faq-body { padding: 0 18px 18px; color: var(--muted); }
+
+/* Footer */
+footer {
+  border-top: 1px solid var(--border);
+  padding-block: var(--space-4);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Reveal on scroll */
+.reveal {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 350ms ease-out, transform 350ms ease-out;
+}
+.reveal.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .btn, .faq-item summary::after { transition: none; }
+}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Main navigation">
+  <div class="container nav-inner">
+    <a class="brand" href="#top">Fake Order <span>Filter Kit</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#problem">The problem</a></li>
+      <li><a href="#kit">What the kit does</a></li>
+      <li><a href="#sample">Free sample</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="container hero-inner">
+    <div>
+      <h1>Filter fake orders before they leave your warehouse.</h1>
+      <p class="lede">A practical kit for Pakistani COD sellers: verify orders, spot the risky ones, and confirm on call or WhatsApp before you pay for a courier.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="fake-order-filter-kit-free-sample.pdf" download>
+          Download the free sample (PDF)
+        </a>
+        <a class="btn btn-ghost" href="#pricing">See the Rs 10,000 offer</a>
+      </div>
+      <p class="hero-note">Free sample PDF, no sign-up needed.</p>
+    </div>
+    <aside class="hero-card" aria-label="What the kit covers">
+      <h3>Inside the kit</h3>
+      <ul>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Order verification steps before dispatch</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Scripts for confirmation calls and WhatsApp</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Checklists to flag risky orders</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> A simple order log template</li>
+      </ul>
+    </aside>
+  </div>
+</header>
+
+<main>
+  <section id="problem">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>The problem every COD seller knows</h2>
+        <p>Cash on delivery is how Pakistan shops online, and it also means you pay the courier first and get paid only if the parcel is accepted.</p>
+      </div>
+      <div class="problem-grid">
+        <div class="problem-card reveal">
+          <h3>Fake orders</h3>
+          <p>Orders placed with no intention to buy, sent out and returned at your cost.</p>
+        </div>
+        <div class="problem-card reveal">
+          <h3>Wrong numbers</h3>
+          <p>A mistyped or dead phone number means the parcel can never be confirmed or delivered.</p>
+        </div>
+        <div class="problem-card reveal">
+          <h3>Refused parcels</h3>
+          <p>The customer changed their mind by the time the courier arrived, and the parcel comes back to you.</p>
+        </div>
+        <div class="problem-card reveal">
+          <h3>Wasted courier charges</h3>
+          <p>Every failed delivery still costs you two-way courier fees, packing and handling time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="kit">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>What the kit helps you do</h2>
+        <p>Four habits, applied to every order, designed to catch problems before the parcel is dispatched.</p>
+      </div>
+      <div class="kit-list">
+        <div class="kit-item reveal">
+          <div class="kit-num" aria-hidden="true"></div>
+          <div>
+            <h3>Verify orders before dispatch</h3>
+            <p>Run each new order through a short verification step so you only ship orders you have actually confirmed.</p>
+          </div>
+        </div>
+        <div class="kit-item reveal">
+          <div class="kit-num" aria-hidden="true"></div>
+          <div>
+            <h3>Spot risky orders early</h3>
+            <p>Use a checklist of warning signs that point to orders more likely to be fake or refused.</p>
+          </div>
+        </div>
+        <div class="kit-item reveal">
+          <div class="kit-num" aria-hidden="true"></div>
+          <div>
+            <h3>Confirm on call or WhatsApp</h3>
+            <p>Ready-made scripts and checklists for a short, polite confirmation call or WhatsApp message.</p>
+          </div>
+        </div>
+        <div class="kit-item reveal">
+          <div class="kit-num" aria-hidden="true"></div>
+          <div>
+            <h3>Keep a simple order log</h3>
+            <p>A plain log of what was confirmed, when and how, so you can see patterns and improve over time.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sample">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Try it first, free</h2>
+        <p>Download the free sample PDF and see exactly how the verification steps, scripts and checklists work before you commit to anything.</p>
+      </div>
+      <div class="sample-panel reveal">
+        <div>
+          <h3>Fake Order Filter Kit — free sample (PDF)</h3>
+          <p>A sample of the kit's verification steps and confirmation scripts, so you can judge the quality yourself.</p>
+        </div>
+        <a class="btn btn-primary" href="fake-order-filter-kit-free-sample.pdf" download>
+          Download the free sample (PDF)
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Web Apps &amp; SaaS — Rs 10,000 one-time</h2>
+        <p>Get a web app or SaaS tool like this one built and published for you, for a single one-time payment.</p>
+      </div>
+      <div class="price-panel reveal">
+        <p class="price-tag">Rs 10,000 <small>one-time payment</small></p>
+        <ul class="includes">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> A landing page or small web app for your business</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Mobile-friendly, responsive design</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Published live so you can share the link</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Basic revisions included</li>
+        </ul>
+        <div class="price-actions">
+          <a class="btn btn-primary" href="https://codestudio.commandercity.org/laibagulzar/" target="_blank" rel="noopener">
+            View laibagulzar's portfolio
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>FAQ</h2>
+      </div>
+      <div class="faq">
+        <details class="faq-item reveal">
+          <summary>What is in the free sample?</summary>
+          <div class="faq-body">A sample of the kit: part of the order verification steps and the confirmation scripts, so you can see how it works before using the full process.</div>
+        </details>
+        <details class="faq-item reveal">
+          <summary>Is Rs 10,000 really one-time?</summary>
+          <div class="faq-body">Yes. It is a single one-time payment for the web app or SaaS tool described above — not a subscription and not a monthly fee.</div>
+        </details>
+        <details class="faq-item reveal">
+          <summary>How do I start?</summary>
+          <div class="faq-body">Start by downloading the free sample PDF. When you are ready, visit laibagulzar's portfolio page to get your own web app or SaaS tool built.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <span>Fake Order Filter Kit · by laibagulzar</span>
+    <a href="#top">Back to top</a>
+  </div>
+</footer>
+
+<script>
+// Mobile menu
+const toggle = document.getElementById("menuToggle");
+const links = document.getElementById("navLinks");
+toggle.addEventListener("click", () => {
+  const open = links.classList.toggle("open");
+  toggle.setAttribute("aria-expanded", open ? "true" : "false");
+  toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+});
+// Close the menu after choosing a link
+links.querySelectorAll("a").forEach((a) =>
+  a.addEventListener("click", () => {
+    links.classList.remove("open");
+    toggle.setAttribute("aria-expanded", "false");
+  })
+);
+
+// Scroll reveal (respects reduced motion via CSS fallback)
+const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const items = document.querySelectorAll(".reveal");
+if (reduce || !("IntersectionObserver" in window)) {
+  items.forEach((el) => el.classList.add("in"));
+} else {
+  const io = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("in");
+          io.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.15 }
+  );
+  items.forEach((el) => io.observe(el));
+}
+</script>
+</body>
+</html>
